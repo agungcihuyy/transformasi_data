@@ -2,9 +2,9 @@
 
 Proyek transformasi data tiket event budaya di Bali (Maret–Agustus 2026): pembersihan kategori, penyeragaman tanggal, normalisasi teks komentar, pembuatan fitur turunan, reshape *wide/long*, dan scaling. Seluruh langkah dijalankan dalam satu notebook yang dapat diulang.
 
-- **Nama:** _isi nama Anda_
-- **NIM:** _isi NIM Anda_
-- **Mata kuliah / Tugas:** _isi_
+- **Nama:** _I Gusti Lanang Agung Wahyu Pandu Rangga_
+- **NIM:** _2501010026_
+- **Mata kuliah / Tugas:** _Data Acquisition and Management_
 
 ---
 
@@ -28,6 +28,7 @@ Transformasi/
 │   └── Transformasi_Event_Budaya.ipynb
 ├── reports/
 │   └── figures/
+│       ├── perbandingan_scaling_pendapatan.png
 │       └── tren_tiket_ma7.png
 └── README.md
 ```
@@ -98,24 +99,6 @@ Transformasi/
 | Ubud Writers Festival | 69 | 59 |
 
 ![Tren tiket](reports/figures/tren_tiket_ma7.png)
-
-## Cara Menjalankan
-
-**Google Colab**
-
-1. Unggah folder `Transformasi` ke `MyDrive`.
-2. Buka `notebooks/Transformasi_Event_Budaya.ipynb` dan jalankan semua sel (*Run all*).
-3. Notebook memuat Drive otomatis dan membaca `/content/drive/MyDrive/Transformasi`.
-
-**Lokal**
-
-```bash
-pip install pandas numpy matplotlib pyarrow jupyter
-cd notebooks
-jupyter notebook Transformasi_Event_Budaya.ipynb
-```
-
-Jalankan dari dalam folder `notebooks/`; folder induknya dikenali otomatis sebagai root proyek.
 
 ## Catatan dan Keterbatasan
 
