@@ -1,0 +1,38 @@
+{
+  "dibuat": "2026-12-02T05:53:32",
+  "sumber": "data/interim/event_budaya_bersih.csv",
+  "jumlah_baris": 150,
+  "jumlah_kolom_awal": 10,
+  "jumlah_kolom_akhir": 31,
+  "kolom_baru": [
+    "asal_pengunjung_raw",
+    "jenis_tiket_raw",
+    "tahun",
+    "bulan",
+    "kuartal",
+    "hari",
+    "minggu_ke",
+    "akhir_pekan",
+    "high_season",
+    "hari_libur",
+    "komentar_bersih",
+    "komentar_token",
+    "jumlah_kata",
+    "pendapatan",
+    "harga_per_menit",
+    "segmen_pembelian",
+    "segmen_durasi",
+    "tiket_ma7",
+    "delta_tiket",
+    "tiket_minmax",
+    "tiket_z"
+  ],
+  "langkah": [
+    "normalisasi asal_pengunjung & jenis_tiket (mapping_kategori.json)",
+    "parsing tanggal 2 format + komponen waktu",
+    "normalisasi teks komentar",
+    "fitur turunan",
+    "reshape wide/long",
+    "scaling min-max & z-score (scaler_params.json)"
+  ]
+}
